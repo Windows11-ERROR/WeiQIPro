@@ -1,0 +1,257 @@
+/* 全局样式 */
+.root {
+    -fx-font-family: "Microsoft YaHei", "SimHei", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f5f5f5;
+}
+
+/* 开始界面样式 */
+.start-screen {
+    -fx-background-image: url('../image/ffflurry.png');
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+.title-label {
+    -fx-font-size: 72px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.subtitle-label {
+    -fx-font-size: 24px;
+    -fx-text-fill: #ecf0f1;
+}
+
+.main-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 15px 40px;
+    -fx-background-color: #3498db;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.main-button:hover {
+    -fx-background-color: #2980b9;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 4);
+}
+
+.info-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #bdc3c7;
+}
+
+/* 游戏界面样式 */
+.game-screen {
+    -fx-background-color: #ecf0f1;
+}
+
+.top-bar {
+    -fx-background-color: linear-gradient(to right, #2c3e50, #34495e);
+    -fx-padding: 10 20 10 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+.app-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.board-pane {
+    -fx-background-color: #d4a574;
+    -fx-border-color: #8b4513;
+    -fx-border-width: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 15, 0, 0, 8);
+}
+
+.side-panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 5);
+    -fx-padding: 20;
+}
+
+.panel-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 15 0;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: #3498db;
+}
+
+.player-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e74c3c;
+}
+
+.info-box {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.info-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #7f8c8d;
+}
+
+.capture-count {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.status-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #27ae60;
+    -fx-padding: 10;
+    -fx-background-color: #d5f4e6;
+    -fx-background-radius: 5;
+}
+
+.action-button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 30;
+    -fx-background-color: #3498db;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.dead-stone-button {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 40;
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.dead-stone-button:hover {
+    -fx-background-color: #c0392b;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 4);
+}
+
+.guide-box {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+}
+
+.guide-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+    -fx-wrap-text: true;
+}
+
+.move-count {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3498db;
+}
+
+/* 对话框样式 */
+.dialog-root {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20, 0, 0, 10);
+}
+
+.dialog-header {
+    -fx-background-color: linear-gradient(to bottom, #2c3e50, #34495e);
+    -fx-background-radius: 15 15 0 0;
+}
+
+.dialog-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.player-instruction {
+    -fx-font-size: 18px;
+    -fx-text-fill: #ecf0f1;
+}
+
+.dialog-board-pane {
+    -fx-background-color: #d4a574;
+}
+
+.dialog-footer {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 0 0 15 15;
+}
+
+.dialog-button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 30;
+    -fx-background-color: #3498db;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.dialog-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* 棋子样式 */
+.stone {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 4, 0, 1, 2);
+}
+
+.stone.black {
+    -fx-fill: #1a1a1a;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 1px;
+}
+
+.stone.white {
+    -fx-fill: #f5f5f5;
+    -fx-stroke: #cccccc;
+    -fx-stroke-width: 1px;
+}
+
+.last-move-marker {
+    -fx-fill: #e74c3c;
+    -fx-stroke: #c0392b;
+    -fx-stroke-width: 2px;
+}
+
+.dead-stone-marker {
+    -fx-fill: rgba(231, 76, 60, 0.5);
+    -fx-stroke: #e74c3c;
+    -fx-stroke-width: 3px;
+    -fx-stroke-dash-array: 5 5;
+}
+
+/* 胜负结果样式 */
+.result-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.result-content {
+    -fx-font-size: 20px;
+    -fx-text-fill: #34495e;
+}
